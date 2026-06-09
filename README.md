@@ -34,8 +34,8 @@ This repository contains the dataset and code for the paper [Towards Personalize
 If you use the code, dataset or model checkpoints, please cite the following work:
 ```bibtex
 @misc{ahmed2026personalizedbanglabookrecommendation,
-      title={Towards Personalized Bangla Book Recommendation: A Large-Scale Multi-Entity Book Graph Dataset}, 
-      author={Rahin Arefin Ahmed and Md. Anik Chowdhury and Sakil Ahmed Sheikh Reza and Devnil Bhattacharjee and Muhammad Abdullah Adnan and Nafis Sadeq},
+      title={Towards Personalized Bangla Book Recommendation: A Large-Scale Heterogeneous Book Graph Dataset}, 
+      author={Rahin Arefin Ahmed and Md. Anik Chowdhury and Sakil Ahmed Sheikh Reza and Devnil Bhattacharjee and Muhammad Abdullah Adnan and Julian McAuley and Nafis Sadeq},
       year={2026},
       eprint={2602.12129},
       archivePrefix={arXiv},
